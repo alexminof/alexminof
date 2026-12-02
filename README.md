@@ -1,5 +1,5 @@
-<h1 align="center">Alex Miño</h1>
-<h3 align="center">Estudiante de la Tecnicatura Universitaria en Programación · UTN FRRe</h3>
+<h1 align="center">Alex Jesús Miño Foschiatti</h1>
+<h3 align="center">Técnico · Estudiante de Programación (UTN) e Informática (UNNE)</h3>
 
 <p align="center">
   Construyo herramientas concretas: aplicaciones de escritorio, automatización con Excel y análisis de datos.
@@ -9,7 +9,9 @@
 
 ## Sobre mí
 
-🎓 Estudiante de la **Tecnicatura Universitaria en Programación** (UTN Facultad Regional Resistencia).
+🎓 Técnico egresado de la **E.E.T. N° 24 «Simón de Iriondo»** (título técnico profesional y personal).
+
+🎓 Estudiante de la **Tecnicatura Universitaria en Programación** (UTN) y de la **Tecnicatura Universitaria en Informática** (UNNE).
 
 🛠️ Me gusta convertir problemas reales en software: desde la gestión de datos hasta la automatización de tareas repetitivas.
 
