@@ -30,10 +30,15 @@
 
 ## Proyectos destacados
 
-### 🚗 Concesionaria Multimarcas
-Aplicación de consola en **Java** para gestionar el catálogo y las ventas de vehículos (autos, camionetas y motos), con reservas, reportes y persistencia.
+### 🚗 Sistema de Gestión de Concesionaria (Java)
+Aplicación de escritorio en **Java SE** con arquitectura en capas (modelo, servicio, persistencia y presentación), interfaz `Vendible`, excepciones propias, serialización de objetos y diagrama UML. Incluye una web con el explorador del código y las decisiones de diseño. *(Trabajo integrador grupal — Programación II)*
 
-→ [Ver repositorio](https://github.com/alexminof/concesionaria-multimarcas)
+→ [Ver repositorio](https://github.com/alexminof/tpi-concesionaria) · [Demo web](https://alexminof.github.io/tpi-concesionaria/)
+
+### 🎲 RPG Bases — una base de datos que se juega
+Juego de rol por turnos en **Python + MySQL/MariaDB** donde las reglas del juego viven en la base: `CHECK`, triggers, vistas y procedimientos almacenados con transacciones y `ROLLBACK` atómico. Incluye un bot que juega partidas completas para verificar las restricciones. *(Trabajo integrador grupal — Informática II)*
+
+→ [Ver repositorio](https://github.com/alexminof/rpg-bases)
 
 ### 📊 Planillas E.E.T. N°24
 Herramienta portable en **Node.js** que automatiza la carga de notas desde las planillas de cada materia a la centralizadora, las libretas y las fichas de alumnos, preservando formatos, bordes y fórmulas del Excel original.
