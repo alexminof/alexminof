@@ -33,21 +33,21 @@
 ### 🚗 Concesionaria Multimarcas
 Aplicación de consola en **Java** para gestionar el catálogo y las ventas de vehículos (autos, camionetas y motos), con reservas, reportes y persistencia.
 
-→ [Ver repositorio](https://github.com/alexin2018/concesionaria-multimarcas)
+→ [Ver repositorio](https://github.com/alexminof/concesionaria-multimarcas)
 
 ### 📊 Planillas E.E.T. N°24
 Herramienta portable en **Node.js** que automatiza la carga de notas desde las planillas de cada materia a la centralizadora, las libretas y las fichas de alumnos, preservando formatos, bordes y fórmulas del Excel original.
 
-→ [Ver repositorio](https://github.com/alexin2018/planillas-eet24)
+→ [Ver repositorio](https://github.com/alexminof/planillas-eet24)
 
 ### 📈 TFI Probabilidad y Estadística
 Análisis de datos en **Python** sobre el dataset Titanic: estadística descriptiva, probabilidad, probabilidad condicional, teorema de Bayes y variables aleatorias.
 
-→ [Ver repositorio](https://github.com/alexin2018/tfi-probabilidad-estadistica)
+→ [Ver repositorio](https://github.com/alexminof/tfi-probabilidad-estadistica)
 
 ## Contacto
 
 ¿Te interesa mi perfil o querés charlar sobre una oportunidad?
 
-- 🌐 Portfolio: [alexin2018.github.io](https://alexin2018.github.io)
-- GitHub: [@alexin2018](https://github.com/alexin2018)
+- 🌐 Portfolio: [alexminof.github.io](https://alexminof.github.io)
+- GitHub: [@alexminof](https://github.com/alexminof)
