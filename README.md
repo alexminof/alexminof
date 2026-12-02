@@ -47,4 +47,5 @@ Análisis de datos en **Python** sobre el dataset Titanic: estadística descript
 
 ¿Te interesa mi perfil o querés charlar sobre una oportunidad?
 
+- 🌐 Portfolio: [alexin2018.github.io](https://alexin2018.github.io)
 - GitHub: [@alexin2018](https://github.com/alexin2018)
