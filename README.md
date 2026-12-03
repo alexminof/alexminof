@@ -24,11 +24,18 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## Proyectos destacados
+
+### 💇 Atelier Turnos — SaaS de turnos para peluquerías
+Aplicación web en **React + TypeScript + Tailwind** con portal de reservas en 4 pasos, agenda por profesional, CRM de clientes y dashboard de métricas. Lógica de dominio pura (disponibilidad, validaciones, analítica) separada de la UI, con tests en **Vitest**.
+
+→ [Ver repositorio](https://github.com/alexminof/atelier-turnos) · [Demo en vivo](https://alexminof.github.io/atelier-turnos/)
 
 ### 🚗 Sistema de Gestión de Concesionaria (Java)
 Aplicación de escritorio en **Java SE** con arquitectura en capas (modelo, servicio, persistencia y presentación), interfaz `Vendible`, excepciones propias, serialización de objetos y diagrama UML. Incluye una web con el explorador del código y las decisiones de diseño. *(Trabajo integrador grupal — Programación II)*
